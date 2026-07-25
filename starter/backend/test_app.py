@@ -1,4 +1,3 @@
-#test movie endpoint
 from . import app
 import os
 
