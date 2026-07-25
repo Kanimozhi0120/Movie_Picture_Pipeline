@@ -30,7 +30,7 @@ module.exports = {
         parser: 'babel-ts',
       },
     ],
-    // Customize your rules here
+    // Customize according to your wish
     'react/prop-types': process.env.FAIL_LINT ? 2 : 0,
     'react/jsx-uses-vars': 'warn',
   },
